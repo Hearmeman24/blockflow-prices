@@ -63,7 +63,8 @@
       "seedream 5",
       "gpt-image-2-6",
       "minimax h3 image",
-      "kie image upscale"
+      "kie image upscale",
+      "happywan"
     ],
     "ignore": [
       "layer-decomposition",
@@ -797,6 +798,105 @@
             "model": "gpt-image-2-6/economy-image-to-image",
             "resolution": "1k",
             "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan, video generation, 480P",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video",
+            "resolution": "480p",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan, video generation, 720P",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video",
+            "resolution": "720p",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan, video generation, 1080P",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video",
+            "resolution": "1080p",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan Prime, video generation, 480P output video",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video-prime",
+            "resolution": "480p",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan Prime, video generation, 480P input video",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video-prime",
+            "resolution": "480p",
+            "variant": "input_video_seconds"
+          }
+        ]
+      },
+      {
+        "description": "HappyWan Prime, video generation, 720P output video",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video-prime",
+            "resolution": "720p",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan Prime, video generation, 720P input video",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video-prime",
+            "resolution": "720p",
+            "variant": "input_video_seconds"
+          }
+        ]
+      },
+      {
+        "description": "HappyWan Prime, video generation, 1080P output video",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video-prime",
+            "resolution": "1080p",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "HappyWan Prime, video generation, 1080P input video",
+        "unit": "credits_per_second",
+        "targets": [
+          {
+            "model": "happywan/video-prime",
+            "resolution": "1080p",
+            "variant": "input_video_seconds"
           }
         ]
       }

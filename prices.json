@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-15T13:50:32Z",
+  "generated_at": "2026-12-08T18:28:54Z",
   "sources": {
     "kie_pricing_api": {
       "url": "https://kie.ai/pricing",
-      "fetched_at": "2026-11-15T13:50:32Z",
+      "fetched_at": "2026-12-08T18:28:54Z",
       "note": "Rows read from POST https://api.kie.ai/client/v1/model-pricing/page, the public list behind https://kie.ai/pricing (unofficial)."
     },
     "piapi_seedance_2": {
       "url": "https://piapi.ai/docs/seedance-api/seedance-2.md",
-      "fetched_at": "2026-11-15T13:50:32Z"
+      "fetched_at": "2026-12-08T18:28:54Z"
     },
     "piapi_seedance_25": {
       "url": "https://piapi.ai/docs/seedance-api/seedance-25.md",
-      "fetched_at": "2026-11-15T13:50:32Z"
+      "fetched_at": "2026-12-08T18:28:54Z"
     },
     "piapi_kling_omni": {
       "url": "https://piapi.ai/docs/kling-api/kling-3-omni-api.md",
-      "fetched_at": "2026-11-15T13:50:32Z"
+      "fetched_at": "2026-12-08T18:28:54Z"
     },
     "piapi_seedream_5": {
       "url": "https://piapi.ai/docs/seedream-api/seedream-5.md",
-      "fetched_at": "2026-11-15T13:50:32Z"
+      "fetched_at": "2026-12-08T18:28:54Z"
     },
     "piapi_super_resolution": {
       "url": "https://piapi.ai/docs/image-editing-api/super-resolution-api.md",
-      "fetched_at": "2026-11-15T13:50:32Z"
+      "fetched_at": "2026-12-08T18:28:54Z"
     }
   },
   "entries": [
@@ -292,6 +292,105 @@
       "usd": 0.025,
       "source": "kie_pricing_api",
       "source_row": "gpt-image-2-6-economy, text-to-image, 1K"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video",
+      "resolution": "1080p",
+      "variant": null,
+      "unit": "credits_per_second",
+      "amount": 40.0,
+      "usd": 0.2,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan, video generation, 1080P"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video",
+      "resolution": "480p",
+      "variant": null,
+      "unit": "credits_per_second",
+      "amount": 10.0,
+      "usd": 0.05,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan, video generation, 480P"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video",
+      "resolution": "720p",
+      "variant": null,
+      "unit": "credits_per_second",
+      "amount": 20.0,
+      "usd": 0.1,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan, video generation, 720P"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video-prime",
+      "resolution": "1080p",
+      "variant": null,
+      "unit": "credits_per_second",
+      "amount": 56.0,
+      "usd": 0.28,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan Prime, video generation, 1080P output video"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video-prime",
+      "resolution": "1080p",
+      "variant": "input_video_seconds",
+      "unit": "credits_per_second",
+      "amount": 33.6,
+      "usd": 0.168,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan Prime, video generation, 1080P input video"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video-prime",
+      "resolution": "480p",
+      "variant": null,
+      "unit": "credits_per_second",
+      "amount": 13.6,
+      "usd": 0.068,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan Prime, video generation, 480P output video"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video-prime",
+      "resolution": "480p",
+      "variant": "input_video_seconds",
+      "unit": "credits_per_second",
+      "amount": 8.16,
+      "usd": 0.0408,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan Prime, video generation, 480P input video"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video-prime",
+      "resolution": "720p",
+      "variant": null,
+      "unit": "credits_per_second",
+      "amount": 28.0,
+      "usd": 0.14,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan Prime, video generation, 720P output video"
+    },
+    {
+      "provider": "kie",
+      "model": "happywan/video-prime",
+      "resolution": "720p",
+      "variant": "input_video_seconds",
+      "unit": "credits_per_second",
+      "amount": 16.8,
+      "usd": 0.084,
+      "source": "kie_pricing_api",
+      "source_row": "HappyWan Prime, video generation, 720P input video"
     },
     {
       "provider": "kie",

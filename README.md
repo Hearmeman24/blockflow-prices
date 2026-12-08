@@ -50,8 +50,10 @@ always the authoritative number.
   applies. PiAPI Kling is written `kling:<version>`, and PiAPI upscaling is
   `upscale`.
 - **`resolution`** is lower case (`720p`, `1k`, `2k`) or `null`.
-- **`variant`** holds any other billing dimension. Today the only value is
-  `video_input`, the per-second rate used when input videos are attached.
+- **`variant`** holds any other billing dimension:
+  - `video_input`, the per-second rate used when input videos are attached;
+  - `input_video_seconds`, the rate for each second of input video, where
+    the provider bills input and output seconds separately (HappyWan Prime).
 - **`unit`**:
   - Kie: `credits_per_second`, `credits_per_image`, `credits_per_extra_image`
     or `credits_per_reference_image`. One Kie credit is $0.005.
