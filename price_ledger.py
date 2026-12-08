@@ -18,7 +18,7 @@ Format (``schema_version`` 1)::
         {"provider": "kie" | "piapi",
          "model": "<provider model identifier>",   # Kie model string; PiAPI task_type or kling:<version>
          "resolution": "720p" | "1k" | ... | null, # lower case
-         "variant": "video_input" | null,          # other billing dimensions
+         "variant": "video_input" | "input_video_seconds" | null,  # other billing dimensions
          "unit": "<one of UNITS>",                 # credits_* for Kie, usd_* for PiAPI
          "amount": <positive number>,
          "usd"?: <number>,                         # USD equivalent, when the source lists it
