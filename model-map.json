@@ -64,7 +64,8 @@
       "gpt-image-2-6",
       "minimax h3 image",
       "kie image upscale",
-      "happywan"
+      "happywan",
+      "nano-banana-3"
     ],
     "ignore": [
       "layer-decomposition",
@@ -72,9 +73,11 @@
       "seedance-v1",
       "svg output",
       "seedream 5.0 lite",
-      "text-to-image / image-to-image"
+      "text-to-image / image-to-image",
+      "nano-banana-3-segment",
+      "nano-banana-3-upscale"
     ],
-    "_ignore_why": "Rows for modes or models BlockFlow does not offer on Kie (layer decomposition, Seedance v1, SVG output, Seedream 5.0 Lite), and GPT Image 2.6 Flare/Sunburst token prices, which cannot be estimated before a run.",
+    "_ignore_why": "Rows for modes or models BlockFlow does not offer on Kie (layer decomposition, Nano Banana 3 segment and upscale, Seedance v1, SVG output, Seedream 5.0 Lite), and GPT Image 2.6 Flare/Sunburst token prices, which cannot be estimated before a run.",
     "rows": [
       {
         "description": "bytedance/seedance-2, 480p no video input",
@@ -897,6 +900,50 @@
             "model": "happywan/video-prime",
             "resolution": "1080p",
             "variant": "input_video_seconds"
+          }
+        ]
+      },
+      {
+        "description": "nano-banana-3, 1K",
+        "unit": "credits_per_image",
+        "targets": [
+          {
+            "model": "nano-banana-3",
+            "resolution": "1k",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "nano-banana-3, 2K",
+        "unit": "credits_per_image",
+        "targets": [
+          {
+            "model": "nano-banana-3",
+            "resolution": "2k",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "nano-banana-3, 4K",
+        "unit": "credits_per_image",
+        "targets": [
+          {
+            "model": "nano-banana-3",
+            "resolution": "4k",
+            "variant": null
+          }
+        ]
+      },
+      {
+        "description": "nano-banana-3, 8K",
+        "unit": "credits_per_image",
+        "targets": [
+          {
+            "model": "nano-banana-3",
+            "resolution": "8k",
+            "variant": null
           }
         ]
       }

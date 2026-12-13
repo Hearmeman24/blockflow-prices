@@ -1,31 +1,31 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-08T18:28:54Z",
+  "generated_at": "2026-12-13T23:13:11Z",
   "sources": {
     "kie_pricing_api": {
       "url": "https://kie.ai/pricing",
-      "fetched_at": "2026-12-08T18:28:54Z",
+      "fetched_at": "2026-12-13T23:13:11Z",
       "note": "Rows read from POST https://api.kie.ai/client/v1/model-pricing/page, the public list behind https://kie.ai/pricing (unofficial)."
     },
     "piapi_seedance_2": {
       "url": "https://piapi.ai/docs/seedance-api/seedance-2.md",
-      "fetched_at": "2026-12-08T18:28:54Z"
+      "fetched_at": "2026-12-13T23:13:11Z"
     },
     "piapi_seedance_25": {
       "url": "https://piapi.ai/docs/seedance-api/seedance-25.md",
-      "fetched_at": "2026-12-08T18:28:54Z"
+      "fetched_at": "2026-12-13T23:13:11Z"
     },
     "piapi_kling_omni": {
       "url": "https://piapi.ai/docs/kling-api/kling-3-omni-api.md",
-      "fetched_at": "2026-12-08T18:28:54Z"
+      "fetched_at": "2026-12-13T23:13:11Z"
     },
     "piapi_seedream_5": {
       "url": "https://piapi.ai/docs/seedream-api/seedream-5.md",
-      "fetched_at": "2026-12-08T18:28:54Z"
+      "fetched_at": "2026-12-13T23:13:11Z"
     },
     "piapi_super_resolution": {
       "url": "https://piapi.ai/docs/image-editing-api/super-resolution-api.md",
-      "fetched_at": "2026-12-08T18:28:54Z"
+      "fetched_at": "2026-12-13T23:13:11Z"
     }
   },
   "entries": [
@@ -600,6 +600,50 @@
       "usd": 0.0275,
       "source": "kie_pricing_api",
       "source_row": "MiniMax H3 Image, text to image, 4K (≤20 MP)"
+    },
+    {
+      "provider": "kie",
+      "model": "nano-banana-3",
+      "resolution": "1k",
+      "variant": null,
+      "unit": "credits_per_image",
+      "amount": 4.0,
+      "usd": 0.02,
+      "source": "kie_pricing_api",
+      "source_row": "nano-banana-3, 1K"
+    },
+    {
+      "provider": "kie",
+      "model": "nano-banana-3",
+      "resolution": "2k",
+      "variant": null,
+      "unit": "credits_per_image",
+      "amount": 6.0,
+      "usd": 0.03,
+      "source": "kie_pricing_api",
+      "source_row": "nano-banana-3, 2K"
+    },
+    {
+      "provider": "kie",
+      "model": "nano-banana-3",
+      "resolution": "4k",
+      "variant": null,
+      "unit": "credits_per_image",
+      "amount": 9.0,
+      "usd": 0.045,
+      "source": "kie_pricing_api",
+      "source_row": "nano-banana-3, 4K"
+    },
+    {
+      "provider": "kie",
+      "model": "nano-banana-3",
+      "resolution": "8k",
+      "variant": null,
+      "unit": "credits_per_image",
+      "amount": 18.0,
+      "usd": 0.09,
+      "source": "kie_pricing_api",
+      "source_row": "nano-banana-3, 8K"
     },
     {
       "provider": "kie",
